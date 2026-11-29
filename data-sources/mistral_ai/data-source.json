@@ -1,0 +1,12 @@
+{
+  "id": "d444d314-d8ff-4037-af19-ca248f0d123c",
+  "isPlugin": true,
+  "kind": "mistral_ai",
+  "options": {
+    "development": {},
+    "production": {},
+    "staging": {}
+  },
+  "pluginKind": "mistral_ai",
+  "type": "default"
+}
